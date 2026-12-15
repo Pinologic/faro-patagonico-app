@@ -1,11 +1,11 @@
 {
-  "version": 29,
-  "apk": "https://github.com/Pinologic/faro-patagonico-app/raw/main/produccion/faro-patagonico.apk?v=29",
-  "web": "https://github.com/Pinologic/faro-patagonico-app/raw/main/produccion/faro-patagonico-web.zip?v=29",
-  "checksum": "e9d9cfaf03a21a7e9f07b5868c9b89965443cba69e1c9558a543112791727af9",
+  "version": 30,
+  "apk": "https://github.com/Pinologic/faro-patagonico-app/raw/main/produccion/faro-patagonico.apk?v=30",
+  "web": "https://github.com/Pinologic/faro-patagonico-app/raw/main/produccion/faro-patagonico-web.zip?v=30",
+  "checksum": "e43db79264d4c6c1a93c799956bb26b7d1c4cf262ef4b3fb608676cd55f8dd99",
   "minApk": 17,
-  "publicada": "2026-12-15T02:01:46.029Z",
-  "commit": "29d29fe",
+  "publicada": "2026-12-15T12:38:20.483Z",
+  "commit": "a7038c1",
   "sinCommitear": false,
-  "construida": "2026-12-15T02:01:41.085Z"
+  "construida": "2026-12-15T12:38:07.458Z"
 }
